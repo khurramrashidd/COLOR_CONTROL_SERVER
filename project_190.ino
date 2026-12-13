@@ -6,7 +6,7 @@
 
 //  ssid , password
 const char ssid[] = "Khurram_Rashid";
-const char password[] = "technology";
+const char password[] = "YOUR_WIFI_PASSWORD";
 
 //  RGb led GPIOs
 const byte r_pin = 25;
